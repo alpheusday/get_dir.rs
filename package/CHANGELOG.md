@@ -79,14 +79,14 @@ use get_dir::{
 +   DirTarget,
 };
 
-- get_dir_by_target(Target { 
--   name: "src", 
+- get_dir_by_target(Target {
+-   name: "src",
 -   ty: TargetType::Dir,
 - });
 
 + GetDir::new()
 +   .targets(vec![
-+       Target::Dir(DirTarget { 
++       Target::Dir(DirTarget {
 +           name: "src",
 +       }),
 +   ])
@@ -104,14 +104,14 @@ use get_dir::{
 +   FileTarget,
 };
 
-- get_dir_by_target_reverse(Target { 
--   name: "LICENSE", 
+- get_dir_by_target_reverse(Target {
+-   name: "LICENSE",
 -   ty: TargetType::File,
 - });
 
 + GetDir::new()
 +   .targets(vec![
-+       Target::File(FileTarget { 
++       Target::File(FileTarget {
 +           name: "LICENSE",
 +       }),
 +   ])

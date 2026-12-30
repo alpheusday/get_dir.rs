@@ -1,13 +1,20 @@
 set shell := ["bash", "-cu"]
 set windows-shell := ["pwsh", "-Command"]
 
+oxfmt := "pnpm exec oxfmt"
+
 # Default action
 _:
     just --list -u
 
+# Install
+i:
+    pnpm install
+
 # Format code
 fmt:
     cargo fmt
+    {{oxfmt}}
 
 # Lint code with ls-lint
 ls-lint:

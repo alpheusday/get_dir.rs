@@ -1,10 +1,6 @@
 [workspace]
 resolver = "2"
-members = [
-    "package",
-    "tests",
-    "bench",
-]
+members = ["package", "tests", "bench"]
 
 [workspace.dependencies]
 async-std = "^1.13.0"
