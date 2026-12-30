@@ -2,6 +2,9 @@
 __MACOSX/
 .DS_Store
 
+# Modules
+node_modules/
+
 # Builds
 /target/
 
