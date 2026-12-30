@@ -11,21 +11,9 @@ readme = "README.md"
 homepage = "https://github.com/alpheusday/get_dir.rs"
 repository = "https://github.com/alpheusday/get_dir.rs"
 license = "MIT"
-keywords = [
-    "get_dir",
-    "dir",
-    "directory",
-    "fs",
-    "util",
-]
-categories = [
-    "filesystem"
-]
-include = [
-    "src/*", 
-    "Cargo.toml",
-    "README.md",
-]
+keywords = ["get_dir", "dir", "directory", "fs", "util"]
+categories = ["filesystem"]
+include = ["src/*", "Cargo.toml", "README.md"]
 
 [package.metadata.docs.rs]
 features = ["all"]
