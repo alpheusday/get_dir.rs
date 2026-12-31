@@ -8,7 +8,6 @@ description = """
 A utility to get directory
 """
 readme = "README.md"
-homepage = "https://github.com/alpheusday/get_dir.rs"
 repository = "https://github.com/alpheusday/get_dir.rs"
 license = "MIT"
 keywords = ["get_dir", "dir", "directory", "fs", "util"]

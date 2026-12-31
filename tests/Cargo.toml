@@ -3,7 +3,7 @@ name = "tests"
 edition = "2024"
 publish = false
 
-[dependencies]
+[dev-dependencies]
 async-std = { workspace = true, features = ["attributes"] }
 get_dir = { workspace = true }
 macro_rules_attribute = { workspace = true }
