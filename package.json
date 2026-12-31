@@ -3,6 +3,6 @@
     "type": "module",
     "devDependencies": {
         "@apst/oxfmt": "~0.2.0",
-        "oxfmt": "~0.78.0"
+        "oxfmt": "~0.85.0"
     }
 }
